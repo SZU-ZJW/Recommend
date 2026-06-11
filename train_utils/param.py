@@ -17,7 +17,7 @@ def add_args_SFT(parser):
     parser.add_argument('--scope_mask_type', type=int, default=3, help='scope_mask type')
     parser.add_argument('--embedding_model', type=str, default=None, help='embedding model path')
     parser.add_argument('--domain', type=str, default='', help='domain')
-    parser.add_argument('--emb_alpha', type=float, default=1.0, help='the weight of emb loss in RecLM-ret')
+    parser.add_argument('--emb_alpha', type=float, default=1.0, help='the weight of emb loss in RecRet')
     parser.add_argument('--teacher_port', type=float, default=2068, help='port of teacher model')
     return parser
 
@@ -63,8 +63,8 @@ def add_args(parse=True, **optional_kwargs):
 
     parser.add_argument("--lm_head", action='store_true', help='train lm_head')
     parser.add_argument("--token_emb", action='store_true', help='train token_emb')
-    parser.add_argument("--item_emb", action='store_true', help='train item_emb in RecLM-ret')
-    parser.add_argument("--only_item_emb_proj", action='store_true', help='only train proj layer in RecLM-ret')
+    parser.add_argument("--item_emb", action='store_true', help='train item_emb in RecRet')
+    parser.add_argument("--only_item_emb_proj", action='store_true', help='only train proj layer in RecRet')
 
     # Inference
     parser.add_argument('--gen_max_length', type=int, default=512, help='gen_max_length')

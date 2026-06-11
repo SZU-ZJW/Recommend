@@ -21,7 +21,7 @@ except ImportError:
 
 
 def parse_args():
-    parser = argparse.ArgumentParser(description="GRPO training on RecLM data")
+    parser = argparse.ArgumentParser(description="GRPO training on RecCGen data")
     parser.add_argument("--data_path", type=str, required=True, help="Path to dataset folder, e.g. data/steam/")
     parser.add_argument("--model_path", type=str, required=True, help="HF model directory produced by SFT merge.")
     parser.add_argument("--output_dir", type=str, required=True, help="Directory to store GRPO checkpoints.")

@@ -3,8 +3,8 @@ SFT_TRAIN_TASKS="SFTSeqRec-MR"
 DATASET=$1
 TRAIN_ARGS=""
 DATA_PATH="data/dataset/$DATASET/"
-USE_CONTROL_SYMBOL="1"  # in {0, 1}. whether to use control symbol? must be '1' for RecLM-ret and RecLM-cgen.
-USE_SCOPE_MASK="1"    # in {0, 1}. whether to use scope mask for RecLM-cgen?
+USE_CONTROL_SYMBOL="1"  # in {0, 1}. whether to use control symbol? must be '1' for RecRet and RecCGen.
+USE_SCOPE_MASK="1"    # in {0, 1}. whether to use scope mask for RecCGen?
 IDX="1"
 MULTI_ROUND_RATIO="0.1"     # between [0, 1]. the ratio of multi round data in train dataset.
 

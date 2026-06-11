@@ -80,7 +80,7 @@ if __name__ == "__main__":
     domain_PCLP = {d: [create_PCLP(f'data/dataset/{d}/')] for d in domains if os.path.exists(f'data/dataset/{d}/')}
 
     with gr.Blocks() as demo:
-        gr.Markdown("# RecLM-cgen")
+        gr.Markdown("# RecCGen")
 
         chatbot = gr.Chatbot(label="Chat history", height=500, show_copy_button=True)
         clear_btn = gr.Button("Clear")
